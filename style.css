@@ -1,0 +1,28 @@
+
+section{
+    display: flex;
+    justify-content: space-between;
+}
+.button{
+background-color: lightblue;
+margin-left: 50px;
+border-radius: 20px;
+}
+h2 {
+  text-shadow: 2px 2px 4px black;
+}
+
+  .about{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+     
+} 
+/* .plan{
+margin-left:20px ;
+
+
+
+} */
+
+
